@@ -1,8 +1,8 @@
 # Phrasy — Privacy Policy
 
-**Effective date:** November 27, 2026
+**Effective date:** November 28, 2026
 
-Phrasy is an AI writing app. You type, paste or dictate a draft, or pick a photo or a chat screenshot, choose a few options, and Phrasy writes ready-to-use versions in your own voice: posts, replies, bios, emails, letters, poems and more. This policy explains, in plain English, what data the app handles and the choices you have.
+Phrasy is an AI writing app that writes and rewrites text in your own voice. You type, paste, or dictate a draft, or pick a photo or a chat screenshot, and Phrasy writes ready-to-use versions: social posts, replies, bios, emails, letters, poems, and more. This policy explains, in plain English, what data the app handles and the choices you have.
 
 ---
 
@@ -16,50 +16,61 @@ Phrasy is an iOS app developed and operated by **Abdullah Al Hadi** (publishing 
 
 ### An anonymous account (no name, email, or password)
 
-On first launch, Phrasy creates an **anonymous account** for your device using Firebase Authentication's anonymous sign-in. **No name, email address, phone number, or password is ever requested or collected.** This anonymous account is a random identifier kept on your device; we cannot use it to look up who you are. The small amount of data our backend keeps (below) is keyed to this anonymous ID.
+On first launch, Phrasy creates an **anonymous account** for your device using Firebase Authentication's anonymous sign-in. **No name, email address, phone number, or password is ever requested or collected for this account.** This anonymous account is a random identifier kept on your device; we cannot use it to look up who you are, because we hold no directly-identifying information about you unless you email us (see "Emailing us" below). What our backend stores about you (below) is keyed to this anonymous ID.
 
 ### On your device
 
-Phrasy keeps your writing on your device, using Apple's SwiftData framework, iOS user defaults and the iOS Keychain:
+The app keeps your writing and settings on your device (using Apple's SwiftData framework, iOS user defaults, and the iOS Keychain):
 
-- **Your history**: what you typed, pasted or dictated, the options you chose, and the versions Phrasy wrote, including your tweaks and your own edits, with your favorites and which versions you copied or shared.
-- **My voice**: the samples you add (things you wrote, a short passage you dictate, or your answers to three quick questions) and the style traits Phrasy noticed in them.
-- **My business**: the business name, what you sell, who buys, and a link, if you fill them in for the Marketing card.
-- **Settings**: your name (used to sign emails and letters), your default output language, versions per result, emoji default, the settings each card remembers, and your onboarding answers.
-- **Purchase and free-use state**: whether Phrasy PRO is active on this device, and how many free writes you have used today.
+- **Your history** — for each write: what you started from, the settings you chose, and the versions Phrasy wrote, with your favorites and which version you copied or shared.
+- **My voice** — your personal voice and, if you set one up, your work voice: the samples you add (things you wrote, or what you said in a 20-second talk, as text), your answers to three quick questions, and the traits Phrasy noticed, with the ones you switched off.
+- **My business** — your business name, what you sell, who buys, and a link, if you fill them in. Phrasy uses them for the Marketing card.
+- **Settings** — your name, if you add it (Phrasy signs your emails and letters with it); your defaults for output language, number of versions, and emoji; the settings each card remembers; and onboarding state.
+- **Purchase and free-use state** — whether Phrasy PRO is currently active on this device, and how many free writes you've used today.
 
-**Your history, voice samples and business details stay on your device. We do not keep a copy.**
+**Your history, My voice, and My business stay on your device. Our server does not keep a copy.**
 
 ### On our backend (Firebase)
 
-Phrasy writes your text on our server, but **our server does not keep what you write**. It stores only:
+Phrasy writes your text on our server, but **our server does not store what you write**. It stores only:
 
-- **Per-account operational data**: when the account was created and last active, usage counters (the daily and hourly counts used for fair-use limits), token and cost totals for the AI generation your account has used, and any limit applied to your account.
-- **Subscription status**: if you buy Phrasy PRO, your entitlement (product, Apple's original transaction ID, expiry) and Apple's notices of renewals, expiries and refunds (see "In-app purchases" below).
+- **Usage counters** — how many writes your account has made this hour and today, used for the hourly and daily limits.
+- **App configuration** — values such as the free limit and the hourly and daily caps, which are the same for everyone and hold nothing about you.
 
-### Sent to Anthropic's AI model to write your text
+It stores **no** subscription status and **no** purchase records. Whether you have Phrasy PRO is kept only on your device, and purchases appear only in our server logs (see "In-app purchases" below).
 
-When you write, rewrite, tweak or ask for new versions, change a setting on a result, save My voice samples, or try your voice, our backend sends what is needed for that request to **Anthropic's Claude AI model**:
+Because we operate this backend, we can access this data. We use it to run usage limits, prevent abuse, and provide support. It is not linked to a name or email, because we don't collect one, unless you contact us yourself. We do not sell it, use it for advertising, or share it with anyone except the service providers in Section 5.
 
-- the text you typed, pasted or dictated, and any detail you add;
-- the options you chose, such as the card, tone, length, platform, occasion and language;
-- your **My voice** samples (up to about 1,500 characters) and the traits you kept on, so the result matches your style;
-- for the Marketing card, your **My business** details;
-- for Post and Bio, a **photo** you pick; for Reply, a **screenshot of a chat** you pick.
+### Sent to Anthropic's AI models to write your text
 
-**A chat screenshot shows other people's names and messages.** It is sent only to work out who said what and to write your reply. Pick only screenshots you are comfortable sharing this way.
+When you write, tweak a version, ask for new versions, or change a setting on a result, the app sends what that request needs to our server, which passes it to **Anthropic's Claude AI models** to write the result. Our server runs on Google Cloud in the United States. Depending on the card, a request includes:
 
-We send this content without your account ID, name or email. Our backend passes it through to Anthropic and **does not store it**: nothing you write, and no photo or screenshot, is saved on our servers or written to our logs. Anthropic processes it to generate the result. Under Anthropic's commercial terms, it may not train its models on this content. Anthropic automatically deletes it within 30 days, unless it must keep it longer to enforce its Usage Policy or comply with the law. If its automated safety systems flag content, Anthropic may keep it for up to 2 years, and the safety scores for up to 7 years. Anthropic's safety systems may decline a request; then nothing is written and no free write is used. We do not send your content to any other AI vendor.
+- the text you typed, pasted, or dictated, and any detail or change you describe;
+- the card and the settings you chose, such as tone, length, platform, occasion, language, and number of versions;
+- the version you're changing, when you tweak one;
+- your **My voice** samples and traits (up to about 1,500 characters), when My voice is on, so the result sounds like you;
+- your **My business** details, for the Marketing card;
+- your name, when Phrasy signs an email or letter with it;
+- a **photo** you add to a social post or a bio;
+- a **chat screenshot** you pick for a reply (see below).
+
+Your My voice samples are also sent when you save them, so the AI can list the traits it notices, and when you tap **Try it**, to show a sentence with and without your voice. If what you write mentions other people, such as a friend's name in a birthday post, that text is sent the same way, so only include what you're comfortable sharing.
+
+**Our server stores none of it.** It passes each request to Anthropic and sends the result back to the app. No text, photo, or screenshot is saved on our servers or written to our logs, and we don't send your account ID with it. Anthropic processes it to write the result; under Anthropic's commercial terms, it may not train its models on this content. Anthropic automatically deletes it within 30 days, unless it must keep it longer to enforce its Usage Policy or comply with the law. If its automated safety systems flag content, Anthropic may keep it for up to 2 years, and the safety scores for up to 7 years. Anthropic's AI may decline a request; then nothing is written, and it doesn't count as a write. We do not send your content to any other AI vendor.
+
+### Chat screenshots show other people's messages
+
+For a reply, you can pick a screenshot of a chat. **It can show other people's names and messages.** Phrasy sends it to our server and on to Anthropic only so the AI can read the chat and write your reply, and shows you what it read before writing. Our server does not keep the screenshot or the messages in it. Anthropic handles it as described above. Pick only screenshots you're comfortable sharing this way.
 
 ### Firebase Analytics
 
-We use Firebase Analytics, configured **without** advertising-identifier support (no IDFA, no ad personalization, no cross-app tracking, no ads), to understand which features are used. It collects:
+We use Firebase Analytics (configured **without** advertising-identifier support — no IDFA, no ad personalization, no cross-app tracking, no ads) to understand feature usage. It collects:
 
 - A per-install device identifier (a Firebase app-instance ID) that resets if you reinstall.
 - Device model, OS version, app version, language, and country (derived from IP, then discarded by Google).
-- Categorical feature-usage events. For example: a screen was viewed (by name); onboarding was completed (and which kinds of writing you picked); a card was opened; a write was requested (the card, tone, input type such as text, voice, photo or screenshot, and language); a result was copied or shared, or handed to another app (which app); a version was tweaked (which kind of tweak); new versions were requested; a setting was changed on a result; My voice was set up (which way); the free limit was reached; the paywall was shown; a plan was selected; a purchase started, completed, was cancelled or failed (product ID and, on failure, a reason code, never price, receipt or payment details); a restore was started and its outcome; the App Store review prompt was shown; or a request was declined.
+- Categorical feature-usage events — for example: an onboarding step was completed, a card was opened, a write was requested (the card, tone, input type such as text, voice, photo, or screenshot, and language), a result was copied, shared, or handed to another app (which app), a version was tweaked (which kind of tweak), new versions were requested, a setting was changed on a result, My voice was set up (which way), the free limit was reached, the paywall was shown, a purchase was made, or a request was declined.
 
-**We never send** your text, photos, screenshots, voice samples or business details to Analytics, only the categorical events listed above. **We do not request App Tracking Transparency** and never read your device's advertising identifier. Phrasy does **not** use Firebase Crashlytics, any other crash-reporting SDK, or any other third-party analytics or advertising SDK.
+**We never send** what you write, your name, photos, screenshots, voice samples, or business details to Analytics — only the categorical events listed above. **We do not request App Tracking Transparency** and never read your device's advertising identifier. Phrasy does **not** use Firebase Crashlytics, any other crash-reporting SDK, or any other third-party analytics or advertising SDK.
 
 ### Firebase App Check
 
@@ -67,56 +78,54 @@ Phrasy uses Firebase App Check (Apple's App Attest) to confirm that requests to 
 
 ### Server logs
 
-Like most online services, our backend keeps technical logs: your anonymous account ID, which card and language you used, how many versions were written, token counts and estimated cost, usage limits, declined requests, errors, and purchase events. Google's infrastructure also records standard request data, such as IP address, app version, and time. We use these logs to run the service, fix faults, and stop abuse, and **we never write your text, photos or screenshots to them**. They are deleted automatically after 30 days.
+Like most online services, our backend keeps technical logs: your anonymous account ID, the card and language you used, token counts and estimated cost, declined requests, errors, and purchase events (see "In-app purchases" below). Google's infrastructure also records standard request data, such as IP address, app version, and time. We use these logs to run the service, fix faults, stop abuse, and track cost and revenue, and we never write your text, photos, or screenshots to them. They are deleted automatically after 30 days.
 
 ### In-app purchases (Phrasy PRO)
 
-Phrasy offers **Phrasy PRO**, an auto-renewing subscription (weekly, monthly, or yearly, with no free trial), handled entirely through Apple's StoreKit 2. **Apple processes the payment**: your card and billing details are never seen by the app or by us. To connect a purchase to your anonymous account, the app attaches a random token to it and sends our backend the transaction ID. Our backend confirms the purchase, and can look up its status, through Apple's App Store Server API, and Apple notifies it of renewals, expiries, and refunds. Your entitlement is stored on your device and on our backend, keyed to your anonymous ID, so limits and access work correctly. These records do not include your name or Apple Account. **Restore Purchases** asks Apple (not us) which products are tied to your Apple Account.
+Phrasy offers **Phrasy PRO**, an auto-renewing subscription (weekly, monthly, or yearly) handled entirely through Apple's StoreKit 2. **Apple processes the payment** — your card and billing details are never seen by the app or by us. Whether PRO is active is stored only on your device. To connect a purchase to your anonymous account, the app attaches a random token to it and sends our backend the transaction ID. Our backend confirms the purchase, and can look up its history and status, through Apple's App Store Server API, and Apple notifies it of renewals, expiries, and refunds. Our backend writes each of these purchase events to our server logs, keyed to your anonymous ID: Apple's transaction IDs, the product, purchase and expiry dates, price and currency, and any refund. We use them to track revenue and refunds. They do not include your name or Apple Account, and they are deleted with the logs after 30 days. Analytics receives purchase events (such as the product and the outcome), never your payment method, receipt, or transaction ID. **Restore Purchases** asks Apple (not us) which products are tied to your Apple Account.
 
-### Copying, sharing, and sending to other apps
+### Copying and sending to other apps
 
-When you tap **Copy**, Phrasy puts the text on your iPhone's clipboard. When you tap a button such as **Instagram**, **WhatsApp**, **X**, **Threads**, **LinkedIn**, **Facebook**, **TikTok**, **YouTube** or **Mail**, Phrasy copies the text, opens that app, and, where the app allows it, fills the text in for you. **Share** uses iOS's standard share sheet. What happens next is between you and that app; we never receive a copy.
+**Copy** puts a version on your iPhone's clipboard. The button next to it opens the app you're writing for — a messaging or social app, or Mail for an email or letter — with your text filled in where that app allows it, or copied and ready to paste. **Share** uses iOS's standard share sheet. Where the text goes next is entirely your choice, under that app's terms — we never receive a copy.
 
 ### Dictation (microphone and speech recognition)
 
-Where Phrasy shows its own **Dictate** button, or when you choose **Talk for 20 seconds** to set up My voice, you can speak instead of typing. This happens only when you tap that button:
+Where Phrasy shows its own **Dictate** button, or when you talk for 20 seconds to set up My voice, you can **speak** instead of typing. This happens only when you tap that button:
 
 - The first time, iOS asks for **Microphone** and **Speech Recognition** permission. You can decline, and everything else in the app keeps working.
 - Audio is captured only while dictation is running, and stops the moment you finish or leave the screen.
-- **We never receive or store the audio.** It is not sent to our backend, to Anthropic, or to Analytics, and Phrasy does not keep a recording.
+- **We never receive or store the audio.** It is not sent to our backend, to Anthropic, or to Analytics, and Phrasy keeps no recording of it.
 - Transcription runs **on your device** wherever iOS supports on-device recognition for your language. Where it does not, iOS sends the audio to **Apple's** speech-recognition service to transcribe it, under the [Apple Privacy Policy](https://www.apple.com/legal/privacy/). That exchange is between you and Apple; we have no access to it.
-- The **transcribed text** appears as if you had typed it. From there it is treated like any other text you type. A My voice passage is saved on your device as a voice sample.
+- The **transcribed text** appears exactly as if you had typed it. From there it is treated like any other text you type — when you write, it travels to our backend and to Anthropic as described above. What you say to set up My voice is saved on your device as a voice sample.
 - The microphone on the iOS keyboard is Apple's own dictation, not part of Phrasy. The app receives only the text, as if you had typed it.
-
-### Photos and screenshots
-
-Phrasy uses iOS's **photo picker**, which needs no permission: the app receives only the one photo or screenshot you pick and cannot see the rest of your library. Phrasy makes a smaller copy, sends it with that one request (see above), and does **not** save it in your history.
 
 ### Emailing us
 
-If you email us, we receive your email address and whatever you write, and we use them only to help you. **Help** in the Me tab starts an email that includes your app version, device model, iOS version, and anonymous **Account ID**, which lets us find the little data our backend keeps; you can see and edit all of it before sending. Our mailbox is hosted by Google (Gmail).
+If you email us, we receive your email address and whatever you write, and we use them only to help you. **Help** in the Me tab starts an email that includes your app version, device model, iOS version, and anonymous **Account ID**, which lets us find your data; you can see and edit all of it before sending. Our mailbox is hosted by Google (Gmail).
 
 ---
 
 ## 3. Permissions the app asks for
 
-Phrasy asks for two optional permissions, each only at the moment you first use the feature that needs it. Decline either and the rest of the app keeps working normally.
+Phrasy asks for two optional permissions, each only at the moment you first use the feature that needs it. Decline either of them and the rest of the app keeps working normally.
 
-- **Microphone**: to capture audio while you dictate with Phrasy's Dictate button or Talk for 20 seconds, and only while dictation is active.
-- **Speech Recognition**: to turn that audio into text (see "Dictation" in Section 2).
+- **Microphone** — to capture audio while you dictate with Phrasy's Dictate button or talk to set up My voice, and only while dictation is active.
+- **Speech Recognition** — to turn that audio into text (see "Dictation" in Section 2).
 
-To use a photo or a screenshot, Phrasy uses iOS's photo picker, which needs no permission. Phrasy does **not** request access to your contacts, camera, location, notifications, calendars, motion data, or health data.
+To add a photo or a chat screenshot, Phrasy uses iOS's **photo picker**, which needs no permission: the app receives only the picture you pick and cannot see the rest of your library. To paste, Phrasy uses iOS's **Paste** button, which needs no permission either: the app reads your clipboard only when you tap it.
+
+Phrasy does **not** request access to contacts, location, motion data, calendars, or health data.
 
 ---
 
 ## 4. How we use this data
 
-- **On-device data** gives you your history, your voice and your settings, offline and fast.
-- **Your anonymous account and the small amount of backend data** let our backend apply free-tier and fair-use limits, keep your PRO entitlement in sync, prevent abuse, and monitor operating cost and revenue.
-- **Content sent to Anthropic** exists solely to write the result you asked for and for Anthropic's own safety checks.
+- **On-device data** gives you fast, offline-friendly access to your history, My voice, and settings.
+- **Your anonymous account and the usage counters on our backend** let us apply hourly and daily limits and prevent abuse.
+- **Content sent to Anthropic** exists solely to write the result you asked for, read a chat screenshot, list your My voice traits or show Try it, and for Anthropic's own safety checks.
 - **Dictated audio** is used only to produce the text that appears in the box you are typing into. We never receive or store it.
-- **Firebase Analytics** tells us, in aggregate, which features are used and where people get stuck, so we can decide what to fix or improve. We look at counts, not individuals.
-- **Server logs** help us run the service, fix faults, and stop abuse. **Emails to us** are used only to help you.
+- **Firebase Analytics** tells us, in aggregate, which features are used and where people get stuck (e.g., at the paywall) so we can decide what to fix or improve. We look at counts, not individuals.
+- **Server logs** help us run the service, fix faults, stop abuse, and track operating cost, revenue, and refunds. **Emails to us** are used only to help you.
 
 We do **not** sell your personal information, and we do not share it for cross-context behavioural advertising (as those terms are defined under the CCPA/CPRA). We do not build advertising profiles or share data with data brokers.
 
@@ -126,7 +135,7 @@ We do **not** sell your personal information, and we do not share it for cross-c
 
 ## 5. Who we share data with
 
-- **Google LLC** (and, for EEA/UK/Swiss users, Google Ireland Limited) operates **Firebase and Google Cloud** (Authentication, Cloud Functions, Cloud Firestore for usage counters and subscription status, logging, App Check, and Analytics) as our service provider, under the [Firebase Data Processing Terms](https://firebase.google.com/terms/data-processing-terms) and [Google Privacy Policy](https://policies.google.com/privacy).
+- **Google LLC** (and, for EEA/UK/Swiss users, Google Ireland Limited) operates **Firebase and Google Cloud** — Authentication, Cloud Functions (our server), Cloud Firestore, logging, App Check, and Analytics — as our service provider, under the [Firebase Data Processing Terms](https://firebase.google.com/terms/data-processing-terms) and [Google Privacy Policy](https://policies.google.com/privacy).
 - **Anthropic, PBC** processes the content described in Section 2 through its Claude API to write and safety-check text, under [Anthropic's Privacy Policy](https://www.anthropic.com/legal/privacy) and [Commercial Terms of Service](https://www.anthropic.com/legal/commercial-terms).
 - **Apple Inc.** processes your in-app purchases, tells our backend about them (see "In-app purchases" in Section 2), and, where on-device speech recognition is unavailable for your language, transcribes dictated audio, under the [Apple Privacy Policy](https://www.apple.com/legal/privacy/).
 - We may also disclose information where required by valid legal process.
@@ -137,22 +146,22 @@ No other third-party analytics, advertising, or tracking SDK is bundled in the a
 
 ## 6. How long we keep it
 
-- **On-device data**: kept on your device until you delete it in the app or uninstall the app. The exceptions are your anonymous sign-in and the count of free writes you have used, which iOS keeps in its Keychain after an uninstall, so reinstalling doesn't reset them.
-- **Backend usage data, entitlement and purchase status**: retained so limits, access and our accounting keep working; erased on request (see Section 7), except where the law requires us to keep a record.
-- **Firebase Analytics**: retained by Google per Firebase's default event retention (up to 14 months).
-- **Server logs**: deleted automatically after 30 days.
-- **Emails to us**: kept in our mailbox until we no longer need them to help you, or until you ask us to delete them.
-- **Copies held by Anthropic**: kept for the periods described in Section 2, which we don't control.
+- **On-device data** — kept on your device until you delete it in the app or uninstall the app. The exceptions are your anonymous sign-in and the count of free writes you've used, which iOS keeps in its Keychain after an uninstall, so reinstalling doesn't reset them.
+- **What you send to write a result** (text, transcripts, voice samples, business details, your name, photos, and screenshots) — never stored on our backend. Our server uses it only for that request.
+- **Anonymous account and usage counters** — retained on our backend so limits keep working; erased on request (see Section 7).
+- **Firebase Analytics** — retained by Google per Firebase's default event retention (up to 14 months).
+- **Server logs**, including purchase events — deleted automatically after 30 days.
+- **Emails to us** — kept in our mailbox until we no longer need them to help you, or until you ask us to delete them.
+- **Copies held by Anthropic** — kept for the periods described in Section 2, which we don't control.
 
 ---
 
 ## 7. Your rights and choices
 
-- **Delete on your device**: delete any item in History, remove My voice samples, or change any setting directly in the app; uninstalling removes your history, voice and settings from the device.
-- **Erase your backend data**: because we don't collect a name or email, we can't look you up automatically. Use **Help** in the Me tab, which adds your Account ID, or email **mukashi.dev@gmail.com**, to request deletion of the account data stored on our backend, and we will locate and erase it.
-- **Turn off analytics system-wide**: iOS **Settings → Privacy & Security → Analytics & Improvements → Share iPhone Analytics**.
-- **Access, correction, erasure, portability, restriction, or objection** under GDPR (EEA/UK), LGPD (Brazil), CCPA/CPRA (California), or similar laws: email **mukashi.dev@gmail.com** and we'll respond within 30 days.
-- **Lodge a complaint** with your local data-protection authority if you're in the EEA, UK, or Switzerland, though we'd appreciate the chance to help first.
+- **Edit or delete on your device** — delete anything in History, and change My voice, My business, your name, or any setting directly in the app; uninstalling removes your history, My voice, My business, and settings from the device.
+- **Erase your backend data** — because we don't collect a name or email, we can't look you up automatically. Use **Help** in the Me tab, which adds your Account ID, or email **mukashi.dev@gmail.com**, to request deletion of your anonymous account and usage counters, and we will locate and erase them. Without your Account ID we may not be able to find your data; if you've deleted the app, reinstalling it on the same device usually brings the same ID back. Server logs, including purchase events, delete themselves after 30 days.
+- **Access, correction, erasure, portability, restriction, or objection** under GDPR (EEA/UK), LGPD (Brazil), CCPA/CPRA (California), or similar laws — email **mukashi.dev@gmail.com** and we'll respond within 30 days.
+- **Lodge a complaint** with your local data-protection authority if you're in the EEA, UK, or Switzerland — though we'd appreciate the chance to help first.
 
 ---
 
@@ -165,15 +174,15 @@ Phrasy is a general-audience writing app and is **not directed to children under
 ## 9. Security
 
 - On-device data is stored in iOS's app sandbox.
-- Our backend keeps no content you write, and its usage data is protected by security rules that block direct access; administrative access is limited to us as the operator, for running and supporting the service.
+- Our backend stores no text, photos, or screenshots, and no subscription or purchase data — only the usage counters and app configuration described in Section 2. Access to it and to our server logs is limited to us as the operator, for running and supporting the service.
 - Data sent to our backend, Anthropic, and Firebase travels over HTTPS (TLS).
-- We deliberately keep our data footprint small: no name or email account database, no copy of your writing, and no card or billing details. No method is perfectly secure, but we will notify you of a breach as required by applicable law.
+- We deliberately keep our data footprint small — no name/email account database, no copy of what you write, and no card or billing details. No method is perfectly secure, but we will notify you of a breach as required by applicable law.
 
 ---
 
 ## 10. Changes & contact
 
-If we change this policy, the new version replaces this page and the "Effective date" above is updated; material changes (for example, a new third-party service or a new category of data) are noted in the app's release notes. This policy applies alongside our [Terms of Use](terms.html).
+If we change this policy, the new version replaces this page and the "Effective date" above is updated; material changes (e.g., a new third-party service, a new category of data) are noted in the app's release notes. This policy applies alongside our [Terms of Use](terms.html).
 
 Questions, requests, or complaints: **mukashi.dev@gmail.com**.
 
