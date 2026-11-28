@@ -1,6 +1,6 @@
 # Phrasy — Privacy Policy
 
-**Effective date:** November 28, 2026
+**Effective date:** November 29, 2026
 
 Phrasy is an AI writing app that writes and rewrites text in your own voice. You type, paste, or dictate a draft, or pick a photo or a chat screenshot, and Phrasy writes ready-to-use versions: social posts, replies, bios, emails, letters, poems, and more. This policy explains, in plain English, what data the app handles and the choices you have.
 
@@ -25,7 +25,7 @@ The app keeps your writing and settings on your device (using Apple's SwiftData 
 - **Your history** — for each write: what you started from, the settings you chose, and the versions Phrasy wrote, with your favorites and which version you copied or shared.
 - **My voice** — your personal voice and, if you set one up, your work voice: the samples you add (things you wrote, or what you said in a 20-second talk, as text), your answers to three quick questions, and the traits Phrasy noticed, with the ones you switched off.
 - **My business** — your business name, what you sell, who buys, and a link, if you fill them in. Phrasy uses them for the Marketing card.
-- **Settings** — your name, if you add it (Phrasy signs your emails and letters with it); **Writing as**, if you choose a woman or a man, so languages that mark gender write about you that way; your defaults for output language, number of versions, and emoji; the settings each card remembers; and onboarding state.
+- **Settings** — your name, if you add it (Phrasy signs your emails and letters with it and uses it in the speeches it writes for you); **Writing as**, if you choose a woman or a man, so languages that mark gender write about you that way; your defaults for output language, number of versions, and emoji; the settings each card remembers; and onboarding state.
 - **Purchase and free-use state** — whether Phrasy PRO is currently active on this device, and how many free writes you've used today.
 
 **Your history, My voice, and My business stay on your device. Our server does not keep a copy.**
@@ -48,9 +48,9 @@ When you write, tweak a version, ask for new versions, or change a setting on a 
 - the text you typed, pasted, or dictated, and any detail or change you describe;
 - the card and the settings you chose, such as tone, length, platform, occasion, language, and number of versions;
 - the version you're changing, when you tweak one;
-- your **My voice** samples and traits (up to about 1,500 characters), when My voice is on, so the result sounds like you;
+- your **My voice** samples and traits (up to about 1,600 characters), when My voice is on, so the result sounds like you;
 - your **My business** details, for the Marketing card;
-- your name, when Phrasy signs an email or letter with it;
+- your name, when Phrasy signs an email or letter with it or writes a speech for you;
 - your **Writing as** choice, when you've picked a woman or a man, with every result;
 - a **photo** you add to a social post or a bio;
 - a **chat screenshot** you pick for a reply (see below).
@@ -69,7 +69,7 @@ We use Firebase Analytics (configured **without** advertising-identifier support
 
 - A per-install device identifier (a Firebase app-instance ID) that resets if you reinstall.
 - Device model, OS version, app version, language, and country (derived from IP, then discarded by Google).
-- Categorical feature-usage events — for example: an onboarding step was completed, a card was opened, a write was requested (the card, tone, input type such as text, voice, photo, or screenshot, and language), a result was copied, shared, or handed to another app (which app), a version was tweaked (which kind of tweak), new versions were requested, a setting was changed on a result, My voice was set up (which way), the free limit was reached, the paywall was shown, a purchase was made, or a request was declined.
+- Categorical feature-usage events — for example: an onboarding step was completed, a card was opened, a write was requested (the card, tone, input type such as text, voice, photo, or screenshot, and language), a result was copied, shared, or handed to another app (which app), a version was tweaked (which kind of tweak) or flipped back to an earlier text, new versions were requested, a setting was changed on a result, the suggestion to set up My voice was shown or accepted, My voice was set up (which way), the free limit was reached, the paywall was shown, a purchase was made, a request was declined, or a screen was viewed (which screen).
 
 **We never send** what you write, your name, your Writing as choice, photos, screenshots, voice samples, or business details to Analytics — only the categorical events listed above. **We do not request App Tracking Transparency** and never read your device's advertising identifier. Phrasy does **not** use Firebase Crashlytics, any other crash-reporting SDK, or any other third-party analytics or advertising SDK.
 
@@ -83,7 +83,7 @@ Like most online services, our backend keeps technical logs: your anonymous acco
 
 ### In-app purchases (Phrasy PRO)
 
-Phrasy offers **Phrasy PRO**, an auto-renewing subscription (weekly, monthly, or yearly) handled entirely through Apple's StoreKit 2. **Apple processes the payment** — your card and billing details are never seen by the app or by us. Whether PRO is active is stored only on your device. To connect a purchase to your anonymous account, the app attaches a token derived from your anonymous account ID (it reveals nothing about you) and sends our backend the transaction ID. Our backend confirms the purchase through Apple's App Store Server API, and Apple notifies it of renewals, expiries, and refunds. Our backend writes each of these purchase events to our server logs, keyed to your anonymous ID: Apple's transaction IDs, the product, purchase and expiry dates, price and currency, and any refund. We use them to track revenue and refunds. They do not include your name or Apple Account, and they are deleted with the logs after 30 days. Analytics receives purchase events (such as the product and the outcome), never your payment method, receipt, or transaction ID. **Restore Purchases** asks Apple (not us) which products are tied to your Apple Account.
+Phrasy offers **Phrasy PRO**, an auto-renewing subscription (weekly, monthly, or yearly) handled entirely through Apple's StoreKit 2. **Apple processes the payment** — your card and billing details are never seen by the app or by us. Whether PRO is active is stored only on your device. To connect a purchase to your anonymous account, the app attaches a token derived from your anonymous account ID (it reveals nothing about you) and sends our backend the transaction ID. Our backend confirms the purchase through Apple's App Store Server API, and Apple notifies it of renewals, expiries, and refunds through RevenueCat (see Section 5). Our backend writes each of these purchase events to our server logs, keyed to your anonymous ID: Apple's transaction IDs, the product, purchase and expiry dates, price and currency, and any refund. We use them to track revenue and refunds. They do not include your name or Apple Account, and they are deleted with the logs after 30 days. Analytics receives purchase events (such as the product and the outcome), never your payment method, receipt, or transaction ID. **Restore Purchases** asks Apple (not us) which products are tied to your Apple Account.
 
 ### Copying and sending to other apps
 
@@ -139,6 +139,7 @@ We do **not** sell your personal information, and we do not share it for cross-c
 - **Google LLC** (and, for EEA/UK/Swiss users, Google Ireland Limited) operates **Firebase and Google Cloud** — Authentication, Cloud Functions (our server), Cloud Firestore, logging, App Check, and Analytics — as our service provider, under the [Firebase Data Processing Terms](https://firebase.google.com/terms/data-processing-terms) and [Google Privacy Policy](https://policies.google.com/privacy).
 - **Anthropic, PBC** processes the content described in Section 2 through its Claude API to write and safety-check text, under [Anthropic's Privacy Policy](https://www.anthropic.com/legal/privacy) and [Commercial Terms of Service](https://www.anthropic.com/legal/commercial-terms).
 - **Apple Inc.** processes your in-app purchases, tells our backend about them (see "In-app purchases" in Section 2), and, where on-device speech recognition is unavailable for your language, transcribes dictated audio, under the [Apple Privacy Policy](https://www.apple.com/legal/privacy/).
+- **RevenueCat, Inc.** receives Apple's notifications about your purchases (transaction IDs, the product, dates, price and currency, refunds, and the token derived from your anonymous account ID) and passes them on to our backend, under the [RevenueCat Privacy Policy](https://www.revenuecat.com/privacy). The app contains no RevenueCat code, and RevenueCat never receives what you write or anything else about you.
 - We may also disclose information where required by valid legal process.
 
 No other third-party analytics, advertising, or tracking SDK is bundled in the app. These providers primarily process data on servers in the **United States**; for EEA/UK/Swiss users, international transfers rely on Standard Contractual Clauses incorporated into each provider's terms.

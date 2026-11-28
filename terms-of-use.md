@@ -1,6 +1,6 @@
 # Phrasy — Terms of Use
 
-**Effective date:** November 28, 2026
+**Effective date:** November 29, 2026
 
 These terms govern your use of the Phrasy iOS app. In short: Phrasy writes and rewrites text with AI, in your own voice. What you write is yours; the words an AI model writes for you are, like any AI output, not guaranteed to be accurate, appropriate, original, or suitable for every purpose, so check them before you use them.
 
@@ -27,7 +27,7 @@ Phrasy is free to download, and the free plan includes a few writes each day (cu
 - **Restoring.** Use **Restore Purchases** in the app to re-apply an active subscription on a new device or after reinstalling.
 - **Refunds.** Handled entirely by **Apple**, not us — request one at [reportaproblem.apple.com](https://reportaproblem.apple.com).
 - Purchases are processed by Apple through the App Store under the [Apple Media Services Terms](https://www.apple.com/legal/internet-services/itunes/).
-- **Fair use.** Phrasy PRO currently includes up to 200 writes a day, and an hourly limit also applies, to keep the service running and stop automated abuse. Writing may pause until a limit resets.
+- **Fair use.** Phrasy PRO currently includes up to 200 writes a day, and an hourly limit also applies, to keep the service running and stop automated abuse. Writing may pause until a limit resets. Free writes come back at midnight in your time zone; the PRO daily limit resets at midnight UTC, and the hourly limit on the hour.
 
 ## 5. Your content
 
