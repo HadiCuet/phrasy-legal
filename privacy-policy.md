@@ -25,7 +25,7 @@ The app keeps your writing and settings on your device (using Apple's SwiftData 
 - **Your history** — for each write: what you started from, the settings you chose, and the versions Phrasy wrote, with your favorites and which version you copied or shared.
 - **My voice** — your personal voice and, if you set one up, your work voice: the samples you add (things you wrote, or what you said in a 20-second talk, as text), your answers to three quick questions, and the traits Phrasy noticed, with the ones you switched off.
 - **My business** — your business name, what you sell, who buys, and a link, if you fill them in. Phrasy uses them for the Marketing card.
-- **Settings** — your name, if you add it (Phrasy signs your emails and letters with it); your defaults for output language, number of versions, and emoji; the settings each card remembers; and onboarding state.
+- **Settings** — your name, if you add it (Phrasy signs your emails and letters with it); **Writing as**, if you choose a woman or a man, so languages that mark gender write about you that way; your defaults for output language, number of versions, and emoji; the settings each card remembers; and onboarding state.
 - **Purchase and free-use state** — whether Phrasy PRO is currently active on this device, and how many free writes you've used today.
 
 **Your history, My voice, and My business stay on your device. Our server does not keep a copy.**
@@ -51,6 +51,7 @@ When you write, tweak a version, ask for new versions, or change a setting on a 
 - your **My voice** samples and traits (up to about 1,500 characters), when My voice is on, so the result sounds like you;
 - your **My business** details, for the Marketing card;
 - your name, when Phrasy signs an email or letter with it;
+- your **Writing as** choice, when you've picked a woman or a man, with every result;
 - a **photo** you add to a social post or a bio;
 - a **chat screenshot** you pick for a reply (see below).
 
@@ -70,7 +71,7 @@ We use Firebase Analytics (configured **without** advertising-identifier support
 - Device model, OS version, app version, language, and country (derived from IP, then discarded by Google).
 - Categorical feature-usage events — for example: an onboarding step was completed, a card was opened, a write was requested (the card, tone, input type such as text, voice, photo, or screenshot, and language), a result was copied, shared, or handed to another app (which app), a version was tweaked (which kind of tweak), new versions were requested, a setting was changed on a result, My voice was set up (which way), the free limit was reached, the paywall was shown, a purchase was made, or a request was declined.
 
-**We never send** what you write, your name, photos, screenshots, voice samples, or business details to Analytics — only the categorical events listed above. **We do not request App Tracking Transparency** and never read your device's advertising identifier. Phrasy does **not** use Firebase Crashlytics, any other crash-reporting SDK, or any other third-party analytics or advertising SDK.
+**We never send** what you write, your name, your Writing as choice, photos, screenshots, voice samples, or business details to Analytics — only the categorical events listed above. **We do not request App Tracking Transparency** and never read your device's advertising identifier. Phrasy does **not** use Firebase Crashlytics, any other crash-reporting SDK, or any other third-party analytics or advertising SDK.
 
 ### Firebase App Check
 
@@ -147,7 +148,7 @@ No other third-party analytics, advertising, or tracking SDK is bundled in the a
 ## 6. How long we keep it
 
 - **On-device data** — kept on your device until you delete it in the app or uninstall the app. The exceptions are your anonymous sign-in and the count of free writes you've used, which iOS keeps in its Keychain after an uninstall, so reinstalling doesn't reset them.
-- **What you send to write a result** (text, transcripts, voice samples, business details, your name, photos, and screenshots) — never stored on our backend. Our server uses it only for that request.
+- **What you send to write a result** (text, transcripts, voice samples, business details, your name, your Writing as choice, photos, and screenshots) — never stored on our backend. Our server uses it only for that request.
 - **Anonymous account and usage counters** — retained on our backend so limits keep working; erased on request (see Section 7).
 - **Firebase Analytics** — retained by Google per Firebase's default event retention (up to 14 months).
 - **Server logs**, including purchase events — deleted automatically after 30 days.
