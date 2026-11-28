@@ -20,12 +20,13 @@ On first launch, Phrasy creates an **anonymous account** for your device using F
 
 ### On your device
 
-The app keeps your writing and settings on your device (using Apple's SwiftData framework, iOS user defaults, and the iOS Keychain):
+The app keeps your writing and settings on your device (using Apple's SwiftData framework, iOS user defaults, the iOS Keychain, and a protected file for drafts):
 
 - **Your history** — for each write: what you started from, the settings you chose, and the versions Phrasy wrote, with your favorites and which version you copied or shared.
 - **My voice** — your personal voice and, if you set one up, your work voice: the samples you add (things you wrote, or what you said in a 20-second talk, as text), your answers to three quick questions, and the traits Phrasy noticed, with the ones you switched off.
 - **My business** — your business name, what you sell, who buys, and a link, if you fill them in. Phrasy uses them for the Marketing card.
 - **Settings** — your name, if you add it (Phrasy signs your emails and letters with it and uses it in the speeches it writes for you); **Writing as**, if you choose a woman or a man, so languages that mark gender write about you that way; your defaults for output language, number of versions, and emoji; the settings each card remembers; and onboarding state.
+- **Unfinished drafts** — what you've typed into the Rewrite field or a card, so you can finish it later, including what Phrasy read from a chat screenshot you picked. A draft stays until you discard it or for a week after you last changed it. The file can only be read while your phone is unlocked and is left out of device backups.
 - **Purchase and free-use state** — whether Phrasy PRO is currently active on this device, and how many free writes you've used today.
 
 **Your history, My voice, and My business stay on your device. Our server does not keep a copy.**
