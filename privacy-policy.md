@@ -26,7 +26,7 @@ The app keeps your writing and settings on your device (using Apple's SwiftData 
 - **My voice** — your personal voice and, if you set one up, your work voice: the samples you add (things you wrote, or what you said in a 20-second talk, as text), your answers to three quick questions, and the traits Phrasy noticed, with the ones you switched off.
 - **My business** — your business name, what you sell, who buys, and a link, if you fill them in. Phrasy uses them for the Marketing card.
 - **Settings** — your name, if you add it (Phrasy signs your emails and letters with it and uses it in the speeches it writes for you); **Writing as**, if you choose a woman or a man, so languages that mark gender write about you that way; your defaults for output language, number of versions, and emoji; the settings each card remembers; and onboarding state.
-- **Unfinished drafts** — what you've typed into the Rewrite field or a card, so you can finish it later, including what Phrasy read from a chat screenshot you picked. A draft stays until you discard it or for a week after you last changed it. The file can only be read while your phone is unlocked and is left out of device backups.
+- **Unfinished drafts** — what you've typed into the Rewrite field or a card, so you can finish it later, including what Phrasy read from a chat screenshot you picked and a conversation you continued with their next message. A draft stays until you discard it or for a week after you last changed it. The file can only be read while your phone is unlocked and is left out of device backups.
 - **Purchase and free-use state** — whether Phrasy PRO is currently active on this device, and how many free writes you've used today.
 
 **Your history, My voice, and My business stay on your device. Our server does not keep a copy.**
@@ -35,7 +35,7 @@ The app keeps your writing and settings on your device (using Apple's SwiftData 
 
 Phrasy writes your text on our server, but **our server does not store what you write**. It stores only:
 
-- **Usage counters** — how many writes your account has made this hour and today, used for the hourly and daily limits.
+- **Usage counters** — how many writes, and how many helper requests (reading a chat screenshot, suggesting answers, or your voice traits and Try it), your account has made this hour and today, used for the hourly and daily limits.
 - **App configuration** — values such as the free limit and the hourly and daily caps, which are the same for everyone and hold nothing about you.
 
 It stores **no** subscription status and **no** purchase records. Whether you have Phrasy PRO is kept only on your device, and purchases appear only in our server logs (see "In-app purchases" below).
@@ -56,13 +56,13 @@ When you write, tweak a version, ask for new versions, or change a setting on a 
 - a **photo** you add to a social post or a bio;
 - a **chat screenshot** you pick for a reply (see below).
 
-Your My voice samples are also sent when you save them, so the AI can list the traits it notices, and when you tap **Try it**, to show a sentence with and without your voice. If what you write mentions other people, such as a friend's name in a birthday post, that text is sent the same way, so only include what you're comfortable sharing.
+Your My voice samples are also sent when you save them, so the AI can list the traits it notices, and when you tap **Try it**, to show a sentence with and without your voice. On a reply, tapping **Suggest answers** sends their message or the chat the same way, so the AI can suggest what you might say, and Phrasy does this too right after it reads a chat screenshot you picked. Suggestions don't use a write. If what you write mentions other people, such as a friend's name in a birthday post, that text is sent the same way, so only include what you're comfortable sharing.
 
 **Our server stores none of it.** It passes each request to Anthropic and sends the result back to the app. No text, photo, or screenshot is saved on our servers or written to our logs, and we don't send your account ID with it. Anthropic processes it to write the result; under Anthropic's commercial terms, it may not train its models on this content. Anthropic automatically deletes it within 30 days, unless it must keep it longer to enforce its Usage Policy or comply with the law. If its automated safety systems flag content, Anthropic may keep it for up to 2 years, and the safety scores for up to 7 years. Anthropic's AI may decline a request; then nothing is written, and it doesn't count as a write. We do not send your content to any other AI vendor.
 
 ### Chat screenshots show other people's messages
 
-For a reply, you can pick a screenshot of a chat. **It can show other people's names and messages.** Phrasy sends it to our server and on to Anthropic only so the AI can read the chat and write your reply, and shows you what it read before writing. Our server does not keep the screenshot or the messages in it. Anthropic handles it as described above. Pick only screenshots you're comfortable sharing this way.
+For a reply, you can pick a screenshot of a chat. **It can show other people's names and messages.** Phrasy sends it to our server and on to Anthropic only so the AI can read the chat, suggest answers and write your reply, and shows you what it read before writing. Our server does not keep the screenshot or the messages in it. Anthropic handles it as described above. Pick only screenshots you're comfortable sharing this way.
 
 ### Firebase Analytics
 
@@ -70,7 +70,7 @@ We use Firebase Analytics (configured **without** advertising-identifier support
 
 - A per-install device identifier (a Firebase app-instance ID) that resets if you reinstall.
 - Device model, OS version, app version, language, and country (derived from IP, then discarded by Google).
-- Categorical feature-usage events — for example: an onboarding step was completed, a card was opened, a write was requested (the card, tone, input type such as text, voice, photo, or screenshot, and language), a result was copied, shared, or handed to another app (which app), a version was tweaked (which kind of tweak) or flipped back to an earlier text, new versions were requested, a setting was changed on a result, the suggestion to set up My voice was shown or accepted, My voice was set up (which way), the free limit was reached, the paywall was shown, a purchase was made, a request was declined, or a screen was viewed (which screen).
+- Categorical feature-usage events — for example: an onboarding step was completed, a card was opened, a write was requested (the card, tone, input type such as text, voice, photo, or screenshot, and language), a result was copied, shared, or handed to another app (which app), a version was tweaked (which kind of tweak) or flipped back to an earlier text, new versions were requested, a setting was changed on a result, suggested answers were asked for or picked on a reply, a reply was continued with their next message, the suggestion to set up My voice was shown or accepted, My voice was set up (which way), the free limit was reached, the paywall was shown, a purchase was made, a request was declined, or a screen was viewed (which screen).
 
 **We never send** what you write, your name, your Writing as choice, photos, screenshots, voice samples, or business details to Analytics — only the categorical events listed above. **We do not request App Tracking Transparency** and never read your device's advertising identifier. Phrasy does **not** use Firebase Crashlytics, any other crash-reporting SDK, or any other third-party analytics or advertising SDK.
 
@@ -124,7 +124,7 @@ Phrasy does **not** request access to contacts, location, motion data, calendars
 
 - **On-device data** gives you fast, offline-friendly access to your history, My voice, and settings.
 - **Your anonymous account and the usage counters on our backend** let us apply hourly and daily limits and prevent abuse.
-- **Content sent to Anthropic** exists solely to write the result you asked for, read a chat screenshot, list your My voice traits or show Try it, and for Anthropic's own safety checks.
+- **Content sent to Anthropic** exists solely to write the result you asked for, read a chat screenshot, suggest answers to a reply, list your My voice traits or show Try it, and for Anthropic's own safety checks.
 - **Dictated audio** is used only to produce the text that appears in the box you are typing into. We never receive or store it.
 - **Firebase Analytics** tells us, in aggregate, which features are used and where people get stuck (e.g., at the paywall) so we can decide what to fix or improve. We look at counts, not individuals.
 - **Server logs** help us run the service, fix faults, stop abuse, and track operating cost, revenue, and refunds. **Emails to us** are used only to help you.
