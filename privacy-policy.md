@@ -27,7 +27,7 @@ The app keeps your writing and settings on your device (using Apple's SwiftData 
 - **My business** — your business name, what you sell, who buys, and a link, if you fill them in. Phrasy uses them for the Marketing card.
 - **Settings** — your name, if you add it (Phrasy signs your emails and letters with it and uses it in the speeches it writes for you); **Writing as**, if you choose a woman or a man, so languages that mark gender write about you that way; your defaults for output language, number of versions, and emoji; the settings each card remembers; and onboarding state.
 - **Unfinished drafts** — what you've typed into the Rewrite field or a card, so you can finish it later, including what Phrasy read from a chat screenshot you picked and a conversation you continued with their next message. A draft stays until you discard it or for a week after you last changed it. The file can only be read while your phone is unlocked and is left out of device backups.
-- **Purchase and free-use state** — whether Phrasy PRO is currently active on this device, and how many free writes you've used today.
+- **Purchase and free-use state** — whether Phrasy PRO is currently active on this device, and how many free writes you've used, and which cards you've tried for free.
 
 **Your history, My voice, and My business stay on your device. Our server does not keep a copy.**
 
@@ -149,7 +149,7 @@ No other third-party analytics, advertising, or tracking SDK is bundled in the a
 
 ## 6. How long we keep it
 
-- **On-device data** — kept on your device until you delete it in the app or uninstall the app. The exceptions are your anonymous sign-in and the count of free writes you've used, which iOS keeps in its Keychain after an uninstall, so reinstalling doesn't reset them.
+- **On-device data** — kept on your device until you delete it in the app or uninstall the app. The exceptions are your anonymous sign-in and the record of your free use (the free writes used and the cards tried), which iOS keeps in its Keychain after an uninstall, so reinstalling doesn't reset them.
 - **What you send to write a result** (text, transcripts, voice samples, business details, your name, your Writing as choice, photos, and screenshots) — never stored on our backend. Our server uses it only for that request.
 - **Anonymous account and usage counters** — retained on our backend so limits keep working; erased on request (see Section 7).
 - **Firebase Analytics** — retained by Google per Firebase's default event retention (up to 14 months).

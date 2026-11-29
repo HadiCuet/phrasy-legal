@@ -27,7 +27,7 @@ Phrasy is free to download, and the free plan includes a few writes each day (cu
 - **Restoring.** Use **Restore Purchases** in the app to re-apply an active subscription on a new device or after reinstalling.
 - **Refunds.** Handled entirely by **Apple**, not us — request one at [reportaproblem.apple.com](https://reportaproblem.apple.com).
 - Purchases are processed by Apple through the App Store under the [Apple Media Services Terms](https://www.apple.com/legal/internet-services/itunes/).
-- **Fair use.** Phrasy PRO currently includes up to 200 writes a day, and an hourly limit also applies, to keep the service running and stop automated abuse. Writing may pause until a limit resets. Free writes come back at midnight in your time zone; the PRO daily limit resets at midnight UTC, and the hourly limit on the hour.
+- **Fair use.** Phrasy PRO gives you unlimited writes for normal personal use. To keep the service running and stop automated abuse, a fair-use limit applies, currently 200 writes a day and 100 an hour; writing may pause until it resets. Free use is a one-time allowance and doesn't renew: the first write on each card, plus a small number of further free writes. The PRO daily limit resets at midnight UTC, and the hourly limit on the hour.
 
 ## 5. Your content
 
