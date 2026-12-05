@@ -1,6 +1,6 @@
 # Phrasy — Privacy Policy
 
-**Effective date:** December 3, 2026
+**Effective date:** December 5, 2026
 
 Phrasy is an AI writing app that writes and rewrites text in your own voice. You type, paste, or dictate a draft, or pick a photo or a chat screenshot, and Phrasy writes ready-to-use versions: social posts, replies, bios, emails, letters, poems, and more. This policy explains, in plain English, what data the app handles and the choices you have.
 
@@ -53,7 +53,7 @@ When you write, tweak a version, ask for new versions, or change a setting on a 
 - your **My business** details, for the Marketing card;
 - your name, when Phrasy signs an email or letter with it or writes a speech for you;
 - your **Writing as** choice, when you've picked a woman or a man, with every result;
-- a **photo** you add to a social post or a bio;
+- a **photo** you add to a social post;
 - a **chat screenshot** you pick for a reply (see below).
 
 Your My voice samples are also sent when you save them, so the AI can list the traits it notices, and when you tap **Try it**, to show a sentence with and without your voice. On a reply, tapping **Suggest answers** sends their message or the chat the same way, so the AI can suggest what you might say, and Phrasy does this too right after it reads a chat screenshot you picked. Suggestions don't use a write. If what you write mentions other people, such as a friend's name in a birthday post, that text is sent the same way, so only include what you're comfortable sharing.
@@ -70,7 +70,7 @@ We use Firebase Analytics (configured **without** advertising-identifier support
 
 - A per-install device identifier (a Firebase app-instance ID) that resets if you reinstall.
 - Device model, OS version, app version, language, and country (derived from IP, then discarded by Google).
-- Categorical feature-usage events — for example: an onboarding screen was viewed or skipped (which one), a card was opened, a write was requested (the card, tone, input type such as text, voice, photo, or screenshot, and language), a result was copied, shared, or handed to another app (which app), a version was tweaked (which kind of tweak) or flipped back to an earlier text, new versions were requested, a setting was changed on a result, suggested answers were asked for or picked on a reply, a reply was continued with their next message, the suggestion to set up My voice was shown or accepted, My voice was set up (which way), the free limit was reached, the paywall was shown, a purchase was made, a request was declined, or a screen was viewed (which screen).
+- Categorical feature-usage events — for example: an onboarding screen was viewed or skipped (which one), a card was opened, a write was requested (the card, tone, input type such as text, voice, photo, or screenshot, and language), a result was copied, shared, or handed to another app (which app), a version was tweaked (which kind of tweak) or flipped back to an earlier text, new versions were requested, a setting was changed on a result, suggested answers were asked for or picked on a reply, a reply was continued with their next message, the suggestion to set up My voice was shown or accepted, My voice was set up (which way), a free write was used, the free limit was reached, the paywall was shown, a purchase was made, a request was declined, or a screen was viewed (which screen).
 
 **We never send** what you write, your name, your Writing as choice, photos, screenshots, voice samples, or business details to Analytics — only the categorical events listed above. **We do not request App Tracking Transparency** and never read your device's advertising identifier. Phrasy does **not** use Firebase Crashlytics, any other crash-reporting SDK, or any other third-party analytics or advertising SDK.
 

@@ -1,6 +1,6 @@
 # Phrasy — Terms of Use
 
-**Effective date:** November 29, 2026
+**Effective date:** December 5, 2026
 
 These terms govern your use of the Phrasy iOS app. In short: Phrasy writes and rewrites text with AI, in your own voice. What you write is yours; the words an AI model writes for you are, like any AI output, not guaranteed to be accurate, appropriate, original, or suitable for every purpose, so check them before you use them.
 
@@ -20,14 +20,14 @@ You must be at least 13 (or the minimum age of digital consent where you live) a
 
 ## 4. Subscriptions & payments
 
-Phrasy is free to download, and the free plan includes a few writes each day (currently 3). For more, you need **Phrasy PRO**, an auto-renewing subscription offered in **weekly, monthly, and yearly** terms. There is no free trial. For each option, the length and current price are shown in the app before you buy, and payment is charged to your Apple Account at confirmation of purchase.
+Phrasy is free to download and free to try: your first write on each card is free, plus a few more free writes (currently 5), and each free write includes a few follow-ups on its results, such as a tweak or new versions. Free use is a one-time allowance and doesn't renew. For more, you need **Phrasy PRO**, an auto-renewing subscription offered in **weekly, monthly, and yearly** terms. There is no free trial. For each option, the length and current price are shown in the app before you buy, and payment is charged to your Apple Account at confirmation of purchase.
 
 - **Auto-renewal.** Your subscription automatically renews for the same term unless you cancel at least 24 hours before the current period ends. Your account is charged for renewal within 24 hours before the end of the current period, at the then-current price.
 - **Managing or cancelling.** Manage or cancel any time in **Settings → [your name] → Subscriptions** on your Apple device. Cancelling stops future renewals but does not refund the current period. Deleting the app does not cancel your subscription.
 - **Restoring.** Use **Restore Purchases** in the app to re-apply an active subscription on a new device or after reinstalling.
 - **Refunds.** Handled entirely by **Apple**, not us — request one at [reportaproblem.apple.com](https://reportaproblem.apple.com).
 - Purchases are processed by Apple through the App Store under the [Apple Media Services Terms](https://www.apple.com/legal/internet-services/itunes/).
-- **Fair use.** Phrasy PRO gives you unlimited writes for normal personal use. To keep the service running and stop automated abuse, a fair-use limit applies, currently 200 writes a day and 100 an hour; writing may pause until it resets. Free use is a one-time allowance and doesn't renew: the first write on each card, plus a small number of further free writes. The PRO daily limit resets at midnight UTC, and the hourly limit on the hour.
+- **Fair use.** Phrasy PRO gives you unlimited writes for normal personal use. To keep the service running and stop automated abuse, a fair-use limit applies, currently 200 writes a day and 100 an hour; writing may pause until it resets. The PRO daily limit resets at midnight UTC, and the hourly limit on the hour.
 
 ## 5. Your content
 
